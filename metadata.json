@@ -1,0 +1,5 @@
+{
+  "name": "Loan Repayment Calculator",
+  "description": "A tool to calculate your loan's monthly payment and generate a detailed amortization schedule. Enter your loan amount, interest rate, and term to see a breakdown of each payment.",
+  "requestFramePermissions": []
+}
